@@ -1,0 +1,11 @@
+drafts/
+tools/
+drafts-fix/
+drafts-archive/
+# the read-through of the drafts (every talk, every answer and Why) — Mr. O's copy, never on the public site
+FOR-YOUR-READ.md
+.DS_Store
+# Ava: the recorder working copies and the list it recorded — the site serves kokoro/, never these
+tools/ava-cache/
+tools/ava-lines.json
+talks/manifest.json

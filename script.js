@@ -45,6 +45,10 @@
 // Each part opens on its own. false = students locked out of that part; Teacher Access and the guest links still open
 // it. Set true to open.
 const SHARE_MODE    = !!window.SHARE_MODE;   // set by share.js — a visitor's link, never a student's
+// A refresh opens at the top of the page (Marcos 12/10, a picture of a refreshed cover cut off at the top: "when i refresh,
+// why is it starting there … im referring to the spot on the page"; 12/11 "Yes, all 38"). Chrome otherwise puts a
+// refreshed page back near where it was scrolled.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 // LOCKED 12/6 (Mr. O: "go live but lock it"): all four parts closed to students; guest links and the Teacher screen still open
 const WARM_UP_OPEN  = false;    // Step 1 · Warm Up — the lesson first; the reminders read themselves aloud
 const REVIEW_OPEN   = false;    // Step 2 · Review — no reminders
